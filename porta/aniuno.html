@@ -2,26 +2,26 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dispersión de Píxeles ImageData | Héctor Inojosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css1.css">
-  <title>Document</title>
 </head>
 <body>
 
   <canvas id="canvas1"></canvas>
-  <img id="image1" src="../img/faviconW2.png" alt="">
+  <img id="image1" src="../img/faviconW2.png" alt="Logo">
   
-  
-  <div class="controls">
-
-      <button id="warpButton">Animar!</button>
-      <a href="../portafolios.html"><button id="re">Regresar</button></a>
-
+  <div class="hud-container">
+    <div class="d-flex gap-2">
+      <a href="../portafolios.html" class="btn-back">← Volver al Portafolio</a>
+      <button id="warpButton" class="btn-action">💥 ¡Dispersar Píxeles!</button>
+    </div>
+    <div class="info-card">
+      <h2>🧩 Manipulación de Píxeles Canvas</h2>
+      <p>Procesamiento de imagen mediante Canvas ImageData y físicas de partículas en JavaScript.</p>
+    </div>
   </div>
-
-
-
 
   <script src="scriptno.js"></script>
 </body>

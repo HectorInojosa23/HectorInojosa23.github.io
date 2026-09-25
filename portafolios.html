@@ -1,122 +1,371 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- CSS only -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-    <title>Portafolios JS</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Portafolio de Proyectos & Labs | Héctor Inojosa</title>
+  <meta name="description" content="Catálogo completo de proyectos web, laboratorios interactivos en JavaScript, animaciones con Canvas API y sitios en WordPress desarrollados por Héctor Inojosa.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/faviconW2.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg fixed-top" style="background-color: #00000070;">
-        <div class="container">
-          <a class="navbar-brand" href="index.html" style="color: white;">
-            <img src="img/faviconW2.png" alt="Bootstrap" width="30" height="24">
-           <strong><em>Héctor Inojosa.</em></strong> 
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-custom" id="main-nav">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="index.html">
+        <img src="img/hec.jpg" alt="Héctor Inojosa" class="brand-avatar">
+        <span class="brand-text">Héctor<span>.</span>dev</span>
+      </a>
+
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="fas fa-bars-staggered fa-lg"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="index.html"><i class="fas fa-arrow-left me-1"></i> Volver al Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom active" href="portafolios.html"><i class="fas fa-layer-group me-1"></i> Todos los Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="Resumen.html"><i class="fas fa-file-invoice me-1"></i> Curriculum</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="index.html#contacto"><i class="fas fa-envelope me-1"></i> Contacto</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn-theme-toggle" id="theme-toggle-btn" title="Cambiar tema">
+            <i class="fas fa-sun" id="theme-icon"></i>
+          </button>
+          <a href="https://wa.me/584242243906" target="_blank" class="btn-cta-nav d-none d-sm-inline-flex">
+            <i class="fab fa-whatsapp"></i> Hablemos
           </a>
-
-
         </div>
-
-      </nav>
-
-
-      <!--Cuerpo de este file-->
-
-
-      <div class="container" style="margin-top: 100px;">
-    
-        <center><h1>Portafolios JavaScript</h1>
-        
-        <p>en esta sección iré colocando animaciones y apps realizadas con JavaScript vainilla es decir 
-            sin ninguna libreria y sin ningun framework del mismo lo haré con programación POO ("<em>progración
-                orientada a objetos.
-            </em>") y alterando el DOM del HTML.
-        </p>
-        
-        </center>
-
-    
+      </div>
     </div>
+  </nav>
 
+  <!-- Header Banner -->
+  <header class="py-5 mt-5 text-center" style="padding-top: 100px !important;">
+    <div class="container">
+      <div class="badge-custom mb-3">
+        <i class="fas fa-brain text-primary"></i>
+        <span>Desarrollo Artesanal • Vibe Coding & Sinergia con IA</span>
+      </div>
+      <h1 class="display-4 fw-bold mb-3">
+        Portafolio & <span class="text-gradient">Laboratorio Interactivo</span>
+      </h1>
+      <p class="text-muted mx-auto" style="max-width: 680px; font-size: 1.1rem;">
+        Colección de proyectos reales en WordPress, maquetaciones responsivas avanzadas y experimentos interactivos programados con JavaScript Vanilla, Canvas API y técnicas aceleradas de <b>Vibe Coding con Inteligencia Artificial</b>.
+      </p>
 
-
-
-<div class="container mt-lg-5" style="margin-top: 20px;">
-
-        <!--primera fila-->
-    <div class="row" style="text-align: center;">
-      <center><h1>JS</h1></center>
-        <div class="col m-3 shadow p-3 bg-body rounded"><a href="porta/animacion dos/anidos.html"  id="pofolioitem">Animación con JavaScript</a></div>
-
+      <!-- Category Filter Pills -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+        <button class="btn-filter active" data-filter="all">Todos los Trabajos</button>
+        <button class="btn-filter" data-filter="wordpress">WordPress & E-Commerce</button>
+        <button class="btn-filter" data-filter="javascript">JavaScript & Canvas</button>
+        <button class="btn-filter" data-filter="css">CSS & Maquetación</button>
+        <button class="btn-filter" data-filter="games">Videojuegos</button>
+      </div>
     </div>
-        <!--primera fila-->
+  </header>
 
-  
-        <div class="row" style="text-align: center;">
+  <!-- Projects Grid -->
+  <main class="container py-4 pb-5 mb-5">
+    <div class="row g-4" id="portfolio-grid">
 
-          <center><h1>CSS</h1></center>
-
-          <div class="col m-3 shadow p-3 bg-body rounded"><a href="portacss/space/index.html"  id="pofolioitem">Página con css y algo del de js para ser reponsiva</a></div>
-          <div class="col m-3 shadow p-3 bg-body rounded"><a href="portacss/trescss/index.html"  id="pofolioitem">Landpage Corporativa uno</a></div>
-      </div> 
-     
-
-</div>
-
-
-
-
-
-  <!--Cuerpo de este file-->
-
-      <!-- footer -->
-
-      <div class="container-fluid mt-lg-4 pt-5 pb-5" id="footer">
-        <div class="row">
-          
-          <div class="col-md border-end border-5" id="cuatro" style="text-align: Justify;">
-           <center> <h3 style="text-decoration: underline;"><em>Héctor Inojosa</em></h3>
-           
-            <br style="text-align: justify;">A la orden y para servirle! Consultor y desarrollador WEB </br>
-            <b>E-mail:</b> inojosahectorrr@gmail.com </br>
-            <b>Telf:</b> +58 0424-2243906 </p></br>
-            <a href="#"><p>Curriculum o resumen</p></a></center>
-          
-          </div>
-
-          <div class="col-md border-end border-5" style="padding: 3%; vertical-align: middle;">
-            <center> <h3 style="text-decoration: underline;">Redes Sociales</h3></center>
-           <div class="row" style="margin: 0;">
-             <div class="col-6" style="margin:auto;"><a href="https://www.youtube.com/channel/UCbcr0Vc1-gCAiq7A1TIGj9A"><center><img width="80" height="80" src="img/you2.png" alt=""></center></a></div>
-             <div class="col-6" style="margin:auto;"><a href="https://www.instagram.com/webtordevr/"><center><img width="80" height="80" src="img/insta2.png" alt=""></center></a></div>
+      <!-- Item 1: WooCommerce E-Commerce -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="wordpress">
+        <div class="glass-card project-card h-100">
+          <div class="project-img-wrap">
+            <img src="img/word3.com.png" alt="Tienda Online WordPress" class="project-img">
+            <div class="project-overlay">
+              <button class="btn-preview-action btn-preview-project" data-img="img/word3.com.png" data-title="WordPress Tienda Online & E-Commerce" data-desc="Plataforma de comercio electrónico con catálogo dinámico, carrito de compras, pasarela de pago y panel administrativo.">
+                <i class="fas fa-eye"></i>
+              </button>
             </div>
-           <!--<div class="row">  
-             <div class="col-3" style="margin-right: 17%;"><a href=""><img width="100" height="100" src="img/face2.png" alt=""></a></div>
-             <div class="col-3 "><a href=""><img width="100" height="100" src="img/twi.png" alt=""></a></div>
-           </div>-->
-           </div>
-
-
+          </div>
+          <div class="project-body">
+            <div>
+              <div class="project-tags">
+                <span class="tag-pill">WordPress</span>
+                <span class="tag-pill">WooCommerce</span>
+                <span class="tag-pill">PHP</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Tienda Online WooCommerce</h3>
+              <p class="small text-muted mb-3">Diseño de tienda virtual para venta de productos con filtros, pasarela de pagos, gestión de envíos y catálogo 100% responsivo.</p>
+            </div>
+            <button class="btn-primary-custom w-100 justify-content-center btn-preview-project" data-img="img/word3.com.png" data-title="WordPress Tienda Online" data-desc="E-commerce con WooCommerce para negocios y marcas.">
+              <i class="fas fa-search-plus"></i> Ver Detalles
+            </button>
+          </div>
         </div>
+      </div>
 
-        
-
+      <!-- Item 2: Corporate Business WordPress -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="wordpress">
+        <div class="glass-card project-card h-100">
+          <div class="project-img-wrap">
+            <img src="img/word2.com.png" alt="Portal Corporativo" class="project-img">
+            <div class="project-overlay">
+              <button class="btn-preview-action btn-preview-project" data-img="img/word2.com.png" data-title="Sitio Web Corporativo" data-desc="Portal institucional moderno con catálogo de servicios, presentación corporativa y llamada a la acción.">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="project-body">
+            <div>
+              <div class="project-tags">
+                <span class="tag-pill">WordPress</span>
+                <span class="tag-pill">Business</span>
+                <span class="tag-pill">SEO</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Sitio Corporativo de Negocio</h3>
+              <p class="small text-muted mb-3">Página web para empresas enfocada en conversión de prospectos, velocidad de carga y presentación de servicios clave.</p>
+            </div>
+            <button class="btn-primary-custom w-100 justify-content-center btn-preview-project" data-img="img/word2.com.png" data-title="Portal Corporativo Empresarial" data-desc="Diseño institucional para marcas y empresas.">
+              <i class="fas fa-search-plus"></i> Ver Detalles
+            </button>
+          </div>
         </div>
+      </div>
 
+      <!-- Item 3: Modern Blog WordPress -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="wordpress">
+        <div class="glass-card project-card h-100">
+          <div class="project-img-wrap">
+            <img src="img/word1.com.png" alt="Blog WordPress" class="project-img">
+            <div class="project-overlay">
+              <button class="btn-preview-action btn-preview-project" data-img="img/word1.com.png" data-title="Blog & Revista Digital" data-desc="Portal editorial dinámico con taxonomías de contenido, buscador de artículos y diseño responsive.">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="project-body">
+            <div>
+              <div class="project-tags">
+                <span class="tag-pill">WordPress</span>
+                <span class="tag-pill">Blog</span>
+                <span class="tag-pill">CMS</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Blog & Revista Digital</h3>
+              <p class="small text-muted mb-3">Espacio editorial dinámico optimizado para lectura móvil, categorías, etiquetas y publicaciones automáticas.</p>
+            </div>
+            <button class="btn-primary-custom w-100 justify-content-center btn-preview-project" data-img="img/word1.com.png" data-title="Blog & Revista Digital" data-desc="Blog moderno autogestionable con WordPress.">
+              <i class="fas fa-search-plus"></i> Ver Detalles
+            </button>
+          </div>
+        </div>
+      </div>
 
-        <div class="container-fluid" style="background-color: black; color: white;
-        font-size: xx-large; align-items: center; padding: 35px; align-content: center;"><center><h3>Héctor Luis Inojosa Gómez desarrollador web. 2022</h3></center></div>
+      <!-- Item 4: Particle Constellation (JS) -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="javascript">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-wand-magic-sparkles"></i></div>
+              <span class="lab-badge">JavaScript POO</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Constelación de Partículas</h3>
+            <p class="small text-muted mb-3">Efecto interactivo con Canvas API en el que cientos de partículas generan conexiones dinámicas según la distancia y responden al cursor.</p>
+            <div class="project-tags">
+              <span class="tag-pill">Canvas 2D</span>
+              <span class="tag-pill">POO</span>
+              <span class="tag-pill">HSL Colors</span>
+            </div>
+          </div>
+          <a href="porta/animacion dos/anidos.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-play"></i> Probar en Pantalla Completa
+          </a>
+        </div>
+      </div>
 
+      <!-- Item 5: 2D Canvas Runner Game -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="games">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-gamepad"></i></div>
+              <span class="lab-badge">Videojuego 2D</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">2D Scroller Canvas Game</h3>
+            <p class="small text-muted mb-3">Juego interactivo 2D con animaciones de sprites por cuadros, bucle de renderizado a 60fps, física de saltos y detección de eventos de teclado.</p>
+            <div class="project-tags">
+              <span class="tag-pill">Sprites</span>
+              <span class="tag-pill">Game Physics</span>
+              <span class="tag-pill">Vanilla JS</span>
+            </div>
+          </div>
+          <a href="porta/juegoUno/juegouno.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-play"></i> Iniciar Videojuego
+          </a>
+        </div>
+      </div>
 
+      <!-- Item 6: Space Tourism Website (CSS) -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="css">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-rocket"></i></div>
+              <span class="lab-badge">Frontend UI</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Space Tourism Portal</h3>
+            <p class="small text-muted mb-3">Sitio web responsivo completo de turismo espacial con menú móvil animado, tipografía moderna y layout con CSS Grid.</p>
+            <div class="project-tags">
+              <span class="tag-pill">CSS Grid</span>
+              <span class="tag-pill">Responsive</span>
+              <span class="tag-pill">Frontend Mentor</span>
+            </div>
+          </div>
+          <a href="portacss/space/index.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-external-link-alt"></i> Abrir Portal Espacial
+          </a>
+        </div>
+      </div>
 
+      <!-- Item 7: Veterinaria Patitta Landing (CSS & JS) -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="css">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-paw"></i></div>
+              <span class="lab-badge">Landing Page</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Veterinaria Patitta</h3>
+            <p class="small text-muted mb-3">Página de aterrizaje corporativa con carrusel de imágenes, efecto parallax en scroll y maquetación comercial.</p>
+            <div class="project-tags">
+              <span class="tag-pill">Slider</span>
+              <span class="tag-pill">Parallax</span>
+              <span class="tag-pill">CSS3</span>
+            </div>
+          </div>
+          <a href="portacss/trescss/index.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-external-link-alt"></i> Ver Landing Page
+          </a>
+        </div>
+      </div>
 
-<script src="JS.js"></script>
-<!-- JavaScript Bundle with Popper -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+      <!-- Item 8: Generative Wave Art (JS) -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="javascript">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-water"></i></div>
+              <span class="lab-badge">Creative Math</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Generador de Ondas</h3>
+            <p class="small text-muted mb-3">Arte generativo basado en trigonometría y funciones periódicas senoidales renderizadas cuadro a cuadro en tiempo real.</p>
+            <div class="project-tags">
+              <span class="tag-pill">Matemáticas</span>
+              <span class="tag-pill">Canvas</span>
+              <span class="tag-pill">Generativo</span>
+            </div>
+          </div>
+          <a href="porta/animacion tres/anitres.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-play"></i> Ver Animación
+          </a>
+        </div>
+      </div>
+
+      <!-- Item 9: Pixel Dispersal (JS) -->
+      <div class="col-md-6 col-lg-4 skill-card-col" data-category="javascript">
+        <div class="glass-card lab-item-card h-100">
+          <div>
+            <div class="lab-icon-header">
+              <div class="feature-icon m-0"><i class="fas fa-cube"></i></div>
+              <span class="lab-badge">Image Processing</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Dispersión de Píxeles</h3>
+            <p class="small text-muted mb-3">Procesamiento de imagen mediante Canvas ImageData para transformar logotipos en nubes de partículas animadas.</p>
+            <div class="project-tags">
+              <span class="tag-pill">ImageData</span>
+              <span class="tag-pill">Partículas</span>
+              <span class="tag-pill">Física</span>
+            </div>
+          </div>
+          <a href="porta/aniuno.html" target="_blank" class="lab-btn-run">
+            <i class="fas fa-play"></i> Probar Efecto
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="custom-modal-backdrop" id="project-modal">
+    <div class="custom-modal-box">
+      <button class="modal-close-btn" id="modal-close-btn" title="Cerrar modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <div class="rounded-3 overflow-hidden border border-secondary border-opacity-25 shadow">
+            <img src="img/word3.com.png" id="modal-img-target" alt="Vista Previa" class="w-100">
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <span class="badge-custom mb-2">Proyecto Destacado</span>
+          <h3 class="h4 fw-bold mb-3" id="modal-title-target">Título de Proyecto</h3>
+          <p class="text-muted small" id="modal-desc-target">Descripción detallada del proyecto.</p>
+          <div class="pt-3 border-top border-secondary border-opacity-10 mt-4">
+            <a href="https://wa.me/584242243906?text=Hola%20H%C3%A9ctor,%20me%20gustar%C3%ADa%20un%20proyecto%20como%20el%20de%20tu%20portafolio" target="_blank" class="btn-primary-custom w-100 justify-content-center">
+              <i class="fab fa-whatsapp"></i> Cotizar Proyecto Similar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-custom" id="toast-notification">
+    <i class="fas fa-circle-check text-success fa-lg"></i>
+    <span id="toast-message">Texto copiado al portapapeles</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container text-center">
+      <div class="d-flex justify-content-center gap-3 mb-3">
+        <a href="index.html" class="text-muted small">Inicio</a>
+        <a href="index.html#sobre-mi" class="text-muted small">Sobre Mí</a>
+        <a href="index.html#habilidades" class="text-muted small">Habilidades</a>
+        <a href="Resumen.html" class="text-muted small">Curriculum</a>
+        <a href="index.html#contacto" class="text-muted small">Contacto</a>
+      </div>
+      <p class="small text-muted mb-0">© 2026 Héctor Luis Inojosa Gómez. Proyecto desarrollado en sinergia Humano + Inteligencia Artificial & Vibe Coding. Desplegado en GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS Logic -->
+  <script src="index.js"></script>
 
 </body>
 </html>

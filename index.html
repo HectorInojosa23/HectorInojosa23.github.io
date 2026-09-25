@@ -1,283 +1,1203 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE-egue">
-    <!-- CSS only -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-    
-    <title>Héctor Inojosa</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Héctor Inojosa | Desarrollador Web Full Stack & Diseñador</title>
+  <meta name="description" content="Portafolio profesional de Héctor Luis Inojosa Gómez. Desarrollador Web Fullstack con experiencia en JavaScript, HTML5, CSS3, PHP, WordPress, React.js y diseño 3D.">
+  <meta name="keywords" content="Héctor Inojosa, Desarrollador Web, Full Stack, WordPress, WooCommerce, JavaScript, Frontend, Backend, PHP, CSS3, Venezuela, Portafolio">
+  <meta name="author" content="Héctor Luis Inojosa Gómez">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Héctor Inojosa | Desarrollador Web Full Stack">
+  <meta property="og:description" content="Explora mis proyectos web, tiendas WordPress, aplicaciones interactivas en JavaScript y soluciones digitales.">
+  <meta property="og:image" content="img/hector.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/faviconW2.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container-fluid">
+  <!-- ========================================================================
+       1. NAVIGATION BAR
+       ======================================================================== -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-custom" id="main-nav">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="#inicio">
+        <img src="img/hec.jpg" alt="Héctor Inojosa" class="brand-avatar">
+        <span class="brand-text">Héctor<span>.</span>dev</span>
+      </a>
 
+      <!-- Mobile Toggle Button -->
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars-staggered fa-lg"></i>
+      </button>
 
-  <div class="form-check form-switch" style="vertical-align: center; padding-top: 40px;" id="cambio">
-   <!-- <center>
-   <button type="button" id="cambio" onclick="changebody()">Cambiar Color</button>
-  </center>-->
-  </div>
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom active" href="#inicio"><i class="fas fa-house me-1"></i> Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#sobre-mi"><i class="fas fa-user me-1"></i> Sobre Mí</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#habilidades"><i class="fas fa-code me-1"></i> Habilidades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#proyectos"><i class="fas fa-laptop-code me-1"></i> Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#laboratorio"><i class="fas fa-flask me-1"></i> Labs JS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#terminal"><i class="fas fa-terminal me-1"></i> Consola</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#contacto"><i class="fas fa-envelope me-1"></i> Contacto</a>
+          </li>
+        </ul>
 
-</div>
-
-    <nav class="navbar navbar-expand-lg fixed-top" style="background-color: #00000070;">
-        <div class="container">
-          <a class="navbar-brand" href="index.html" style="color: white;">
-            <img src="img/faviconW2.png" alt="Bootstrap" width="30" height="24">
-           <strong><em>Héctor Inojosa.</em></strong> 
+        <!-- Right Action Items (Theme Toggle & CTA) -->
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn-theme-toggle" id="theme-toggle-btn" title="Cambiar tema">
+            <i class="fas fa-sun" id="theme-icon"></i>
+          </button>
+          <a href="https://wa.me/584242243906?text=Hola%20H%C3%A9ctor,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto" target="_blank" class="btn-cta-nav d-none d-sm-inline-flex">
+            <i class="fab fa-whatsapp"></i> Hablemos
           </a>
-
-          <ul class="nav justify-content-center">
-            <li class="nav-item">
-              <a class="nav-link active" id="primernav" href="portafolios.html">HTML/CSS/JS</a>
-            </li> 
-              
-           
-          </ul>
-
-
         </div>
-
-
-      </nav>
-
-
-
-
-      
-
-
-      <div class="container" style="margin-top: 40px; margin-bottom: 20px;">
-        <div class="row d-flex">
-            <div class="col-md-8 border-end border-5 align-items-center" id="uno">
-              <h1 style="text-decoration: underline;"><b>PERFIL PERSONAL</b></h1>
-              <p>Soy una persona muy responsable, creativa! y comprometida y de personalidad muy tranquila. Siempre me ha gustado la tecnología y ser autodidacta. Me visualizo como un programador en el campo de la informática teniendo además, 
-                gusto por el diseño grafico, por lo que manejo cómodamente el software relacionado como por ejemplo: Adobe Photoshop, Krita, Blender entre otros.</p>
-
-            </div>
-
-            <div class="col-md align-items-center" id="dos"><center><img class="img-thumbnail rounded-circle border border-5 border-dark" width="200" height="200" src="img/hec.jpg" alt="Hector Inojosa">
-             <h3 style="text-decoration: underline;"><em>Héctor Inojosa</em></h3>
-              <p>Programador y Desarrollador WEB</p> </center></div>
-
-        </div>
-       
-
       </div>
-
-
-
-      
-
-
-
-      <div class="container-fluid mt-lg-4">
-    <div id="sk">
-        <h1 id="sk1">Habilidades o <em>Skills!</em></h1>
-        <p id="sk2">Esta Web esta deplegada en un hosting de githud por lo cual sólo se puede Usar HTML/CSS y JS se les llama páginas estaticas pero yo trataré de hacerlá
-            lo más dinamica :D posible a través de animaciones con CSS directamente y con JS para las más
-            complicadas. Además trataré de hacer apps con JavaScript en la sección de portafolios. Además, a continicación les presentare algunas de mis 
-            otras habilidades con una breve explicación.
-        </p>
     </div>
-  </div>
+  </nav>
 
+  <!-- ========================================================================
+       2. HERO SECTION
+       ======================================================================== -->
+  <header class="hero-section" id="inicio">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-glow-bg"></div>
+    <div class="hero-glow-bg-2"></div>
 
-
-
-
-
-  <div class="content">
-    <div class="container" id="medida" style="border-bottom: 5px solid white; border-left: 5px solid white; background-color: darkorange;
-    border-radius: 0 25px 25px 0;">
-      
-      <div class="row" style="margin: 30px 0px;">
-            <center><h1>Mis Dominios en Gráfica</h1></center>
-      <div class="" ><div class="hidden ht barra p-3" style="background-color: lightblue;"><h3>HTML, CSS, JS.</h3><h4>Avanzado: 100%</h4></div></div>
-      <div class="" ><div class="hidden ph barra p-3" style="background-color: lightgreen;"><h3>PHP, Wordpress, React.js.</h3><h4>Experto: 85%</h4></div></div>
-      <div class="" ><div class="hidden my barra p-3" style="background-color: lightyellow;"><h3>MySQL, Kotlin, Android Studio.</h3><h4>Familiar: 80%</h4></div></div>
-    </div>
-
-    </div>
-    
-  </div>
-
-
-    <div class="cube"><em><b>Explicación</b></em></div>
-
-
-
-
-
-
-<div class="container-fluid" id="parallax">
-
-        <center><div class="container row" id="tres">
-
-            <div class="col"><center><img width="200" height="200" src="img/html.png" alt="">
-            
-                <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>HTML5</b></em> o bien "HyperText Markup Language". Es el esqueleto y la estructura de los sitios WEB
-                  por medio de etiquetas y atributos.</p></div>
-            
-            </center></div>
-            <div class="col"><center><img width="200" height="200" src="img/css.png" alt="">
-            
-                <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>CSS3</b></em> La hoja de estilos de los sitios WEB que le da la apariencia
-                  y diseño adapable o bien responsive, cuenta con librerias y frameworks como por ejemplo SASS y Bootstrap.</p></div>
-            
-            </center></div>
-            <div class="col"><center><img width="200" height="200" src="img/JS.png" alt="">
-            
-                <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>JavaScript</b></em> El Lenguaje por execelencia de la WEB cuenta con gran
-                  cantidad de librerias, FrameWorks y Funcionalidades.</p></div>
-
-            </center></div>
-
-
-        </div>
-
-        <div class="container row" id="tres">
-
-            <div class="col"><center><img width="200" height="200" src="img/wordpress.png" alt="">
-            
-                <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>WORDPRESS</b></em> El CMS basado en PHP que se usa en más del 40% de web aproximamente</p></div>
-            
-            </center></div>
-            <div class="col"><center><img width="200" height="200" src="img/sql.png" alt="">
-            
-              <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>MySQL</b></em> Gestor y manajador de base de datos relacionales.</p></div>
-            
-            </center></div>
-            <div class="col"><center><img width="200" height="200" src="img/php.png" alt="">
-            
-              <div style="padding-top: 10px; padding-bottom: 10px;"><p><em><b>PHP</b></em> Lenguaje de Programación back-end, en el que se basa wordpress y gran cantidad
-                de sitios WEBS.</p></div>
-            
-            </center></div>
-
-
-        </div>
-    </center>
-
-      </div>
-    
-
-<div class="container-fluid mt-5">
-
-      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="false">
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-        </div>
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img src="img/word1.com.png" class="d-block w-100" alt="Wordpress" style="min-height: 480px;">
-            <div class="carousel-caption d-md-block" style="font-size: 30px; color: white;
-            text-shadow: 2px 2px 4px #000000;">
-              <h3>Un blog de wordpress</h3>
-              <p>Precio a consultar</p>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <img src="img/word2.com.png" class="d-block w-100" alt="Wordpress" style="min-height: 480px;">
-            <div class="carousel-caption d-md-block" style="font-size: 30px; color: white;
-            text-shadow: 2px 2px 4px #000000;">
-              <h3>Un wordpress para tu negocio</h3>
-              <p>Precio a consultar</p>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <img src="img/word3.com.png" class="d-block w-100" alt="Wordpress" style="min-height: 480px;">
-            <div class="carousel-caption d-md-block" style="font-size: 30px; color: white;
-            text-shadow: 2px 2px 4px #000000;">
-              <h3>Un wordpress para tu negocio y con tienda online</h3>
-              <p>Precio a consultar</p>
-            </div>
-          </div>
-        </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
-      </div>
-
-
-    </div>
-
-      <div class="container-fluid" style="padding-bottom: 30px;">
-
-        <center><a href="#cambio"><button class="btn btn-primary">Volver Arriba.</button></a></center>
-
-      </div>
-
-
-
-    <div class="container-fluid mt-lg-4 pt-5 pb-5" id="footer">
-        <div class="row">
-          
-          <div class="col-md border-end border-5" id="cuatro" style="text-align: Justify;">
-            <center> <h3 style="text-decoration: underline;"><em>Héctor Inojosa</em></h3>
-            
-             <br style="text-align: justify;">A la orden y para servirle! Consultor y desarrollador WEB </br>
-             <b>E-mail:</b> webtordev@gmail.com </br>
-             <b>Telf:</b> +58 0424-2243906 </p></br>
-            <!-- <a href="Resumen.html"><p>Curriculum o resumen</p></a>--></center>
-           
-           </div>
- 
-           <div class="col-md border-end border-5" style="padding: 3%; vertical-align: middle;">
-             <center> <h3 style="text-decoration: underline;">Redes Sociales</h3></center>
-            <div class="row" style="margin: 0;">
-              <div class="col-6" style="margin:auto;"><a href="https://www.youtube.com/channel/UCbcr0Vc1-gCAiq7A1TIGj9A"><center><img width="80" height="80" src="img/you2.png" alt=""></center></a></div>
-              <div class="col-6" style="margin:auto;"><a href="https://www.instagram.com/webtordev_sitios_web_venezuela/"><center><img width="80" height="80" src="img/insta2.png" alt=""></center></a></div>
-             </div>
-            <!--<div class="row">  
-              <div class="col-3" style="margin-right: 17%;"><a href=""><img width="100" height="100" src="img/face2.png" alt=""></a></div>
-              <div class="col-3 "><a href=""><img width="100" height="100" src="img/twi.png" alt=""></a></div>
-            </div>-->
-            </div>
-
-       <!-- <div class="col">
-
-            <div class="jumbotron">
-              <h1 class="display-3">Portafolios JS</h1>
-              <p class="lead">animaciones y apps elaboradas con JavaScript</p>
-              <hr class="my-2">
-              <p>Más información</p>
-              <p class="lead">
-                <a class="btn btn-primary btn-lg" href="portafolios.html" role="button">Ver portafolios</a>
-              </p>
-            </div>
-
-        </div>-->
-
-        </div>
-
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
         
+        <!-- Left Column: Bio & Intro -->
+        <div class="col-lg-7 text-center text-lg-start reveal-fade">
+          <div class="badge-custom mb-3">
+            <span class="badge-pulse"></span>
+            <span>Desarrollo Fullstack • Vibe Coding & Sinergia con IA</span>
+          </div>
 
+          <h1 class="hero-title">
+            Hola, soy <span class="text-gradient">Héctor Inojosa</span>
+          </h1>
+
+          <div class="hero-typewriter-wrap justify-content-center justify-content-lg-start">
+            <span class="text-muted">Especialidad:</span>
+            <span class="typewriter-text" id="typewriter-text"></span>
+          </div>
+
+          <p class="hero-desc">
+            Desarrollador Web apasionado por transformar ideas en sitios web dinámicos, veloces y memorables. Combino bases sólidas de programación artesanal con <b>Vibe Coding e Inteligencia Artificial</b> para acelerar la innovación y crear productos digitales de alto impacto.
+          </p>
+
+          <div class="hero-buttons justify-content-center justify-content-lg-start">
+            <a href="#proyectos" class="btn-primary-custom">
+              <i class="fas fa-rocket"></i> Ver Proyectos
+            </a>
+            <a href="portafolios.html" class="btn-secondary-custom">
+              <i class="fas fa-flask"></i> Explorar Labs JS
+            </a>
+            <a href="Resumen.html" class="btn-secondary-custom">
+              <i class="fas fa-file-invoice"></i> Ver Curriculum
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-3 mt-4">
+            <span class="text-muted small fw-bold">Conéctate conmigo:</span>
+            <a href="https://wa.me/584242243906" target="_blank" class="social-btn-round" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://github.com/HectorInojosa23" target="_blank" class="social-btn-round" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/webtordevr/" target="_blank" class="social-btn-round" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/channel/UCbcr0Vc1-gCAiq7A1TIGj9A" target="_blank" class="social-btn-round" title="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
         </div>
 
+        <!-- Right Column: Avatar with Floating Tech Badges -->
+        <div class="col-lg-5 reveal-fade reveal-delay-2">
+          <div class="avatar-showcase-wrap">
+            
+            <!-- Floating Tech Chips -->
+            <div class="floating-chip chip-1">
+              <img src="img/JS.png" width="20" height="20" alt="JavaScript">
+              <span>JavaScript ES6+</span>
+            </div>
+            <div class="floating-chip chip-2">
+              <img src="img/wordpress.png" width="20" height="20" alt="WordPress">
+              <span>WordPress & WooCommerce</span>
+            </div>
+            <div class="floating-chip chip-3">
+              <img src="img/php.png" width="20" height="20" alt="PHP">
+              <span>PHP Backend</span>
+            </div>
+            <div class="floating-chip chip-4">
+              <img src="img/css.png" width="20" height="20" alt="CSS3">
+              <span>Responsive CSS3</span>
+            </div>
 
-        <div class="container-fluid" style="background-color: black; color: white;
-        font-size: xx-large; align-items: center; padding: 35px; align-content: center;"><center><h3>Héctor Luis Inojosa Gómez desarrollador web. 2022</h3></center></div>
+            <!-- Rotating Glowing Avatar -->
+            <div class="avatar-ring">
+              <img src="img/hector.jpg" alt="Héctor Luis Inojosa Gómez" class="avatar-img-inner">
+            </div>
 
+          </div>
+        </div>
 
+      </div>
 
+      <!-- Quick Metrics Strip -->
+      <div class="row stats-counter-strip mt-5 g-3 reveal-fade reveal-delay-3">
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">+4</div>
+            <div class="stat-label">Años de Aprendizaje & Creación</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Diseño Responsivo & Móvil</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">+15</div>
+            <div class="stat-label">Proyectos & Demos Creados</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="stat-number">Fullstack</div>
+            <div class="stat-label">Frontend, Backend & CMS</div>
+          </div>
+        </div>
+      </div>
 
-<script src="index.js"></script>
-<!-- JavaScript Bundle with Popper -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       3. ABOUT ME SECTION (SOBRE MÍ)
+       ======================================================================== -->
+  <section class="about-section" id="sobre-mi">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Conóceme Más</span>
+        <h2 class="section-title">Perfil Profesional & <span class="text-gradient">Filosofía</span></h2>
+        <p class="section-desc">Responsable, creativo, autodidacta y apasionado por resolver problemas reales mediante código limpio y diseño atractivo.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        
+        <!-- Left Box: Personal Bio -->
+        <div class="col-lg-6 reveal-fade reveal-delay-1">
+          <div class="glass-card about-card h-100">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="feature-icon m-0">
+                <i class="fas fa-id-card"></i>
+              </div>
+              <div>
+                <h3 class="h4 mb-0">Héctor Luis Inojosa Gómez</h3>
+                <span class="text-primary fw-bold small">Desarrollador Web & Consultor Digital</span>
+              </div>
+            </div>
+
+            <p class="mb-3">
+              Soy una persona responsable, perseverante y con una personalidad tranquila y metódica. Mi fascinación por la informática me ha llevado a ser un programador autodidacta con sólida base en tecnologías frontend y backend.
+            </p>
+            <p class="mb-4">
+              Además del código, cuento con un gusto natural por el <b>diseño gráfico y 3D</b>, lo que me permite crear interfaces de usuario no solo funcionales, sino estéticamente placenteras y bien jerarquizadas.
+            </p>
+
+            <h5 class="fw-bold mb-3"><i class="fas fa-palette me-2 text-primary"></i>Software Creativo que Domino:</h5>
+            <div class="about-badge-list">
+              <span class="badge-custom"><i class="fas fa-cube"></i> Blender 3D</span>
+              <span class="badge-custom"><i class="fas fa-brush"></i> Krita</span>
+              <span class="badge-custom"><i class="fas fa-image"></i> Adobe Photoshop</span>
+              <span class="badge-custom"><i class="fas fa-vector-square"></i> Figma UI</span>
+            </div>
+
+            <div class="pt-3 border-top border-secondary border-opacity-10 mt-4 d-flex flex-wrap gap-3 align-items-center justify-content-between">
+              <div>
+                <span class="text-muted small d-block">Ubicación:</span>
+                <span class="fw-bold">Venezuela 🇻🇪 (Trabajo Remoto)</span>
+              </div>
+              <a href="#contacto" class="btn-primary-custom py-2 px-3 small">
+                <i class="fas fa-handshake"></i> Contratar Servicios
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Box: 4 Pillars of Value -->
+        <div class="col-lg-6 reveal-fade reveal-delay-2">
+          <div class="row g-3 h-100">
+            
+            <div class="col-sm-6">
+              <div class="about-feature-box">
+                <div class="feature-icon">
+                  <i class="fas fa-code"></i>
+                </div>
+                <h4 class="h5 fw-bold mb-2">Desarrollo Web a Medida</h4>
+                <p class="small mb-0">Creación de sitios dinámicos con HTML5, CSS3, JavaScript puro y React, cuidando la semántica y arquitectura.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="about-feature-box">
+                <div class="feature-icon">
+                  <i class="fab fa-wordpress-simple"></i>
+                </div>
+                <h4 class="h5 fw-bold mb-2">WordPress & E-Commerce</h4>
+                <p class="small mb-0">Tiendas WooCommerce completas, blogs autogestionables y sitios corporativos optimizados para ventas.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="about-feature-box">
+                <div class="feature-icon">
+                  <i class="fas fa-mobile-screen-button"></i>
+                </div>
+                <h4 class="h5 fw-bold mb-2">100% Responsivo</h4>
+                <p class="small mb-0">Diseño adaptado perfectamente a cualquier pantalla: móviles, tablets, laptops y monitores ultra panorámicos.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="about-feature-box">
+                <div class="feature-icon">
+                  <i class="fas fa-bolt"></i>
+                </div>
+                <h4 class="h5 fw-bold mb-2">Rendimiento & SEO</h4>
+                <p class="small mb-0">Carga veloz, imágenes optimizadas, buenas prácticas de accesibilidad y estructura para motores de búsqueda.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. SKILLS & TECH STACK SECTION (HABILIDADES)
+       ======================================================================== -->
+  <section class="skills-section" id="habilidades">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Stack Tecnológico</span>
+        <h2 class="section-title">Habilidades & <span class="text-gradient">Dominios Técnicos</span></h2>
+        <p class="section-desc">Conjunto de lenguajes, frameworks, bases de datos y herramientas creativas que utilizo para dar vida a proyectos digitales.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="skill-filter-nav reveal-fade">
+        <button class="btn-filter active" data-filter="all">Todas</button>
+        <button class="btn-filter" data-filter="frontend">Frontend</button>
+        <button class="btn-filter" data-filter="backend">Backend & CMS</button>
+        <button class="btn-filter" data-filter="vibe-ai">Vibe Coding & IA</button>
+        <button class="btn-filter" data-filter="mobile">Datos & Móvil</button>
+        <button class="btn-filter" data-filter="design">Diseño & 3D</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="row g-4" id="skills-grid">
+        
+        <!-- Skill 1: HTML5 -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="frontend">
+          <div class="glass-card skill-card reveal-fade">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/html.png" alt="HTML5">
+              </div>
+              <div>
+                <h4 class="skill-name">HTML5 Semántico</h4>
+                <span class="skill-level-text">Estructura & Buenas Prácticas SEO</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Avanzado</span>
+                <span class="skill-percentage">100%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="100%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2: CSS3 & SASS -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="frontend">
+          <div class="glass-card skill-card reveal-fade reveal-delay-1">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/css.png" alt="CSS3">
+              </div>
+              <div>
+                <h4 class="skill-name">CSS3 / SASS / Grid</h4>
+                <span class="skill-level-text">Flexbox, Animaciones & Responsive</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Avanzado</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 3: JavaScript -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="frontend">
+          <div class="glass-card skill-card reveal-fade reveal-delay-2">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/JS.png" alt="JavaScript">
+              </div>
+              <div>
+                <h4 class="skill-name">JavaScript (ES6+)</h4>
+                <span class="skill-level-text">DOM, Canvas, POO & Asincronía</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Avanzado</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 4: WordPress & WooCommerce -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="backend">
+          <div class="glass-card skill-card reveal-fade">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/wordpress.png" alt="WordPress">
+              </div>
+              <div>
+                <h4 class="skill-name">WordPress & WooCommerce</h4>
+                <span class="skill-level-text">CMS, Tiendas Online & Plugins</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Experto</span>
+                <span class="skill-percentage">92%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="92%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 5: PHP -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="backend">
+          <div class="glass-card skill-card reveal-fade reveal-delay-1">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/php.png" alt="PHP">
+              </div>
+              <div>
+                <h4 class="skill-name">PHP Backend</h4>
+                <span class="skill-level-text">Lógica Servidor, CRUD & Formularios</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Sólido</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 6: MySQL -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="mobile">
+          <div class="glass-card skill-card reveal-fade reveal-delay-2">
+            <div class="skill-header">
+              <div class="skill-icon-wrap">
+                <img src="img/sql.png" alt="MySQL">
+              </div>
+              <div>
+                <h4 class="skill-name">MySQL Relacional</h4>
+                <span class="skill-level-text">Consultas, Tablas & Estructuras</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Sólido</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 7: React.js -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="frontend">
+          <div class="glass-card skill-card reveal-fade">
+            <div class="skill-header">
+              <div class="skill-icon-wrap text-info fs-3">
+                <i class="fab fa-react"></i>
+              </div>
+              <div>
+                <h4 class="skill-name">React.js</h4>
+                <span class="skill-level-text">Componentes, Hooks & Estado</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Intermedio</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 8: Kotlin & Android Studio -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="mobile">
+          <div class="glass-card skill-card reveal-fade reveal-delay-1">
+            <div class="skill-header">
+              <div class="skill-icon-wrap text-success fs-3">
+                <i class="fab fa-android"></i>
+              </div>
+              <div>
+                <h4 class="skill-name">Kotlin & Android</h4>
+                <span class="skill-level-text">Desarrollo Móvil Nativo</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Familiar</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 9: Blender 3D & Photoshop -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="design">
+          <div class="glass-card skill-card reveal-fade reveal-delay-2">
+            <div class="skill-header">
+              <div class="skill-icon-wrap text-warning fs-3">
+                <i class="fas fa-cubes"></i>
+              </div>
+              <div>
+                <h4 class="skill-name">Blender 3D & Photoshop</h4>
+                <span class="skill-level-text">Modelado 3D, Krita & Edición Gráfica</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Avanzado</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 10: Vibe Coding & AI Pair Programming -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="vibe-ai">
+          <div class="glass-card skill-card reveal-fade">
+            <div class="skill-header">
+              <div class="skill-icon-wrap text-primary fs-3">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div>
+                <h4 class="skill-name">Vibe Coding & IA</h4>
+                <span class="skill-level-text">Desarrollo Acelerado & AI Pair Programming</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Experto</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 11: Prompt Engineering & AI Workflows -->
+        <div class="col-md-6 col-lg-4 skill-card-col" data-category="vibe-ai">
+          <div class="glass-card skill-card reveal-fade reveal-delay-1">
+            <div class="skill-header">
+              <div class="skill-icon-wrap text-info fs-3">
+                <i class="fas fa-microchip"></i>
+              </div>
+              <div>
+                <h4 class="skill-name">Prompt Engineering & Tools</h4>
+                <span class="skill-level-text">LLMs, Agentes, Refactorización & Auditoría</span>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-muted">Dominio: Avanzado</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. WORDPRESS & CLIENT PROJECTS (PROYECTOS)
+       ======================================================================== -->
+  <section class="projects-section" id="proyectos">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Soluciones Web</span>
+        <h2 class="section-title">Sitios <span class="text-gradient">WordPress & Negocios</span></h2>
+        <p class="section-desc">Plataformas web diseñadas para clientes, con alto impacto visual, optimización móvil y herramientas de monetización.</p>
+      </div>
+
+      <div class="row g-4">
+        
+        <!-- Project 1: WooCommerce Store -->
+        <div class="col-lg-4 col-md-6 reveal-fade">
+          <div class="glass-card project-card">
+            <div class="project-img-wrap">
+              <img src="img/word3.com.png" alt="Tienda Online WordPress" class="project-img">
+              <div class="project-overlay">
+                <button class="btn-preview-action btn-preview-project" data-img="img/word3.com.png" data-title="WordPress Tienda Online & E-Commerce" data-desc="Plataforma de comercio electrónico con catálogo dinámico, carrito de compras, pasarela de pago y panel administrativo para gestión de inventario y pedidos." title="Ver Captura Completa">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span class="tag-pill">WordPress</span>
+                  <span class="tag-pill">WooCommerce</span>
+                  <span class="tag-pill">PHP</span>
+                  <span class="tag-pill">E-Commerce</span>
+                </div>
+                <h3 class="project-title">Tienda Online & E-Commerce</h3>
+                <p class="project-desc">Solución completa para venta de productos digitales y físicos, optimizada para conversión y compras seguras desde móviles.</p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top border-secondary border-opacity-10">
+                <span class="text-muted small"><i class="fas fa-check-circle text-success me-1"></i> Listo para Clientes</span>
+                <button class="btn-primary-custom py-1 px-3 small btn-preview-project" data-img="img/word3.com.png" data-title="WordPress Tienda Online" data-desc="Detalle del diseño de tienda online WooCommerce desarrollado con WordPress y responsive design.">
+                  Detalles <i class="fas fa-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Corporate Business -->
+        <div class="col-lg-4 col-md-6 reveal-fade reveal-delay-1">
+          <div class="glass-card project-card">
+            <div class="project-img-wrap">
+              <img src="img/word2.com.png" alt="WordPress Corporativo" class="project-img">
+              <div class="project-overlay">
+                <button class="btn-preview-action btn-preview-project" data-img="img/word2.com.png" data-title="Sitio Web Corporativo para Negocios" data-desc="Portal institucional moderno diseñado para captar clientes potenciales, presentar catálogo de servicios, testimonios y formulario de contacto directo." title="Ver Captura Completa">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span class="tag-pill">WordPress</span>
+                  <span class="tag-pill">Business</span>
+                  <span class="tag-pill">Responsive</span>
+                  <span class="tag-pill">SEO Ready</span>
+                </div>
+                <h3 class="project-title">Portal Corporativo Empresarial</h3>
+                <p class="project-desc">Presencia profesional en Internet para empresas de servicios, con llamadas a la acción estratégicas y alta velocidad de carga.</p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top border-secondary border-opacity-10">
+                <span class="text-muted small"><i class="fas fa-check-circle text-success me-1"></i> Alta Conversión</span>
+                <button class="btn-primary-custom py-1 px-3 small btn-preview-project" data-img="img/word2.com.png" data-title="Portal Corporativo Empresarial" data-desc="Diseño enfocado en branding empresarial, confianza y captación de prospectos en línea.">
+                  Detalles <i class="fas fa-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Modern Blog & Magazine -->
+        <div class="col-lg-4 col-md-6 reveal-fade reveal-delay-2">
+          <div class="glass-card project-card">
+            <div class="project-img-wrap">
+              <img src="img/word1.com.png" alt="Blog WordPress" class="project-img">
+              <div class="project-overlay">
+                <button class="btn-preview-action btn-preview-project" data-img="img/word1.com.png" data-title="Blog & Revista Digital" data-desc="Sitio editorial dinámico con taxonomías de contenido, buscador de artículos, comentarios y suscripción por correo." title="Ver Captura Completa">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span class="tag-pill">WordPress</span>
+                  <span class="tag-pill">Blog</span>
+                  <span class="tag-pill">CMS</span>
+                  <span class="tag-pill">Contenido</span>
+                </div>
+                <h3 class="project-title">Blog & Revista Digital</h3>
+                <p class="project-desc">Espacio dinámico para creadores de contenido, marcas y artículos de opinión, con panel intuitivo para publicar en segundos.</p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-3 border-top border-secondary border-opacity-10">
+                <span class="text-muted small"><i class="fas fa-check-circle text-success me-1"></i> Autogestionable</span>
+                <button class="btn-primary-custom py-1 px-3 small btn-preview-project" data-img="img/word1.com.png" data-title="Blog & Revista Digital" data-desc="Estructura editorial limpia con lectura optimizada para dispositivos móviles.">
+                  Detalles <i class="fas fa-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. JAVASCRIPT & CSS INTERACTIVE LABS (LABS JS)
+       ======================================================================== -->
+  <section class="labs-section" id="laboratorio">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Experimentación & Código Puro</span>
+        <h2 class="section-title">Laboratorio <span class="text-gradient">JS & CSS Interactivo</span></h2>
+        <p class="section-desc">Demostraciones técnicas creadas con JavaScript Vanilla, Canvas API, animaciones CSS avanzadas y lógica orientada a objetos.</p>
+      </div>
+
+      <div class="row g-4">
+        
+        <!-- Lab 1: Canvas Constellation -->
+        <div class="col-md-6 col-lg-4 reveal-fade">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-wand-magic-sparkles"></i></div>
+                <span class="lab-badge">Canvas 2D</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Constelación de Partículas</h4>
+              <p class="small text-muted mb-3">Sistema de partículas dinámicas interconectadas que reaccionan al movimiento del ratón y toques táctiles con colores HSL.</p>
+              <div class="project-tags">
+                <span class="tag-pill">JavaScript</span>
+                <span class="tag-pill">Canvas API</span>
+                <span class="tag-pill">POO</span>
+              </div>
+            </div>
+            <a href="porta/animacion dos/anidos.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-play"></i> Probar Animación en Vivo
+            </a>
+          </div>
+        </div>
+
+        <!-- Lab 2: 2D Canvas Runner Game -->
+        <div class="col-md-6 col-lg-4 reveal-fade reveal-delay-1">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-gamepad"></i></div>
+                <span class="lab-badge">Game Dev</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Minijuego Scroller 2D</h4>
+              <p class="small text-muted mb-3">Videojuego 2D desarrollado en Canvas con sprites animados, bucle de animación, físicas de salto y detección de colisiones.</p>
+              <div class="project-tags">
+                <span class="tag-pill">Sprites 2D</span>
+                <span class="tag-pill">Game Loop</span>
+                <span class="tag-pill">Físicas</span>
+              </div>
+            </div>
+            <a href="porta/juegoUno/juegouno.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-play"></i> Jugar Minijuego
+            </a>
+          </div>
+        </div>
+
+        <!-- Lab 3: Space Tourism Website -->
+        <div class="col-md-6 col-lg-4 reveal-fade reveal-delay-2">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-rocket"></i></div>
+                <span class="lab-badge">Responsive UI</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Portal Space Tourism</h4>
+              <p class="small text-muted mb-3">Maquetación avanzada multipágina con menú interactivo para dispositivos móviles, animaciones CSS y diseño futurista.</p>
+              <div class="project-tags">
+                <span class="tag-pill">CSS Grid</span>
+                <span class="tag-pill">Mobile Nav</span>
+                <span class="tag-pill">Frontend</span>
+              </div>
+            </div>
+            <a href="portacss/space/index.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-external-link-alt"></i> Abrir Portal Espacial
+            </a>
+          </div>
+        </div>
+
+        <!-- Lab 4: Veterinaria Patitta Landing -->
+        <div class="col-md-6 col-lg-4 reveal-fade">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-paw"></i></div>
+                <span class="lab-badge">Landing Page</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Landing Veterinaria Patitta</h4>
+              <p class="small text-muted mb-3">Página de aterrizaje corporativa con slider interactivo de imágenes, efecto parallax en scroll y maquetación comercial.</p>
+              <div class="project-tags">
+                <span class="tag-pill">Slider JS</span>
+                <span class="tag-pill">Parallax</span>
+                <span class="tag-pill">CSS Flexbox</span>
+              </div>
+            </div>
+            <a href="portacss/trescss/index.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-external-link-alt"></i> Ver Landing Page
+            </a>
+          </div>
+        </div>
+
+        <!-- Lab 5: Generative Wave Art -->
+        <div class="col-md-6 col-lg-4 reveal-fade reveal-delay-1">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-water"></i></div>
+                <span class="lab-badge">Creative Code</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Generador de Ondas Visuales</h4>
+              <p class="small text-muted mb-3">Animación matemática generativa en tiempo real sobre elemento Canvas, explorando oscilaciones senoidales y gradientes.</p>
+              <div class="project-tags">
+                <span class="tag-pill">Trigonometría</span>
+                <span class="tag-pill">Canvas</span>
+                <span class="tag-pill">Visual Art</span>
+              </div>
+            </div>
+            <a href="porta/animacion tres/anitres.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-play"></i> Ver Arte Generativo
+            </a>
+          </div>
+        </div>
+
+        <!-- Lab 6: Interactive Pixel Warp -->
+        <div class="col-md-6 col-lg-4 reveal-fade reveal-delay-2">
+          <div class="glass-card lab-item-card">
+            <div>
+              <div class="lab-icon-header">
+                <div class="feature-icon m-0"><i class="fas fa-cube"></i></div>
+                <span class="lab-badge">Pixel Art</span>
+              </div>
+              <h4 class="h5 fw-bold mb-2">Manipulación de Píxeles</h4>
+              <p class="small text-muted mb-3">Efecto de dispersión y reordenamiento de píxeles a partir de una imagen mediante procesamiento de datos de imagen en Canvas.</p>
+              <div class="project-tags">
+                <span class="tag-pill">ImageData</span>
+                <span class="tag-pill">Manipulación</span>
+                <span class="tag-pill">Física</span>
+              </div>
+            </div>
+            <a href="porta/aniuno.html" target="_blank" class="lab-btn-run">
+              <i class="fas fa-play"></i> Ver Efecto Píxeles
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Button to full portfolio page -->
+      <div class="text-center mt-5 reveal-fade">
+        <a href="portafolios.html" class="btn-primary-custom py-3 px-4">
+          <i class="fas fa-layer-group"></i> Ver Catálogo Completo de Portafolio
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. INTERACTIVE TERMINAL SIMULATOR (CONSOLA DEVELOPER)
+       ======================================================================== -->
+  <section class="py-5" id="terminal">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Experiencia Interactiva</span>
+        <h2 class="section-title">Terminal del <span class="text-gradient">Desarrollador</span></h2>
+        <p class="section-desc">Escribe comandos en tiempo real o usa los accesos rápidos para inspeccionar mis datos técnicos de forma dinámica.</p>
+      </div>
+
+      <div class="row justify-content-center reveal-fade">
+        <div class="col-lg-10">
+          
+          <div class="terminal-card">
+            
+            <!-- Terminal Header -->
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <div class="dot dot-red"></div>
+                <div class="dot dot-yellow"></div>
+                <div class="dot dot-green"></div>
+              </div>
+              <div class="terminal-title">bash — hector@portfolio: ~ (interactive)</div>
+              <div class="text-muted small"><i class="fas fa-code"></i> v2.6.0</div>
+            </div>
+
+            <!-- Terminal Body -->
+            <div class="terminal-body">
+              <div style="color: #10b981; margin-bottom: 15px;">
+                ¡Bienvenido a la consola interactiva de Héctor Inojosa! Escribe <span style="color: #f59e0b; font-weight: bold;">help</span> para ver la lista de comandos disponibles.
+              </div>
+
+              <!-- Dynamic Output Container -->
+              <div id="terminal-output"></div>
+
+              <!-- Input Line -->
+              <div class="terminal-input-row">
+                <span class="terminal-prompt">hector@portfolio:~$</span>
+                <input type="text" id="terminal-input" class="terminal-input" placeholder="Escribe un comando (ej: skills, projects, contact, hire)..." autocomplete="off" spellcheck="false">
+              </div>
+            </div>
+
+            <!-- Quick Command Chips Bar -->
+            <div class="p-3 bg-dark border-top border-secondary border-opacity-10 d-flex flex-wrap align-items-center gap-2">
+              <span class="small text-muted me-2 font-monospace"><i class="fas fa-terminal"></i> Acciones rápidas:</span>
+              <button class="quick-cmd-btn" data-cmd="skills">skills</button>
+              <button class="quick-cmd-btn" data-cmd="projects">projects</button>
+              <button class="quick-cmd-btn" data-cmd="about">about</button>
+              <button class="quick-cmd-btn" data-cmd="contact">contact</button>
+              <button class="quick-cmd-btn" data-cmd="hire">hire</button>
+              <button class="quick-cmd-btn" data-cmd="clear">clear</button>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. EXPERIENCE & RESUME (EXPERIENCIA & CV)
+       ======================================================================== -->
+  <section class="py-5" id="experiencia">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">Trayectoria & Formación</span>
+        <h2 class="section-title">Experiencia & <span class="text-gradient">Curriculum Vitae</span></h2>
+        <p class="section-desc">Evolución profesional continua, proyectos completados y desarrollo de habilidades prácticas.</p>
+      </div>
+
+      <div class="row g-5 align-items-center">
+        
+        <!-- Left: Timeline -->
+        <div class="col-lg-6 reveal-fade">
+          <div class="timeline-wrap">
+            
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2023 - Presente</div>
+              <h4 class="h5 fw-bold mb-1">Desarrollador Web Full Stack Freelance</h4>
+              <p class="small text-muted mb-0">Creación de sitios web a medida, implementación de tiendas online con WooCommerce, personalización de temas WordPress y desarrollo de interfaces con JavaScript moderno.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2022 - 2023</div>
+              <h4 class="h5 fw-bold mb-1">Desarrollo de Aplicaciones Interactivas & Labs</h4>
+              <p class="small text-muted mb-0">Programación de minijuegos con Canvas API, maquetaciones responsivas avanzadas (CSS Grid/Flexbox) y despliegue continuo en GitHub Pages.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2021 - 2022</div>
+              <h4 class="h5 fw-bold mb-1">Formación Autodidacta & Fundamentos de Software</h4>
+              <p class="small text-muted mb-0">Especialización en HTML5, CSS3, JavaScript, PHP, MySQL, bases de Kotlin para Android y dominio de herramientas de diseño gráfico (Photoshop, Krita, Blender).</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: CV Preview Card -->
+        <div class="col-lg-6 reveal-fade reveal-delay-2">
+          <div class="glass-card p-4 text-center">
+            <div class="mb-3">
+              <i class="fas fa-file-pdf fa-3x text-primary"></i>
+            </div>
+            <h3 class="h4 fw-bold mb-2">Curriculum Vitae / Resumen</h3>
+            <p class="text-muted small mb-4">
+              Visualiza mi resumen profesional completo con infografía detallada de competencias, datos de contacto y antecedentes técnicos.
+            </p>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a href="Resumen.html" class="btn-primary-custom">
+                <i class="fas fa-eye"></i> Ver Curriculum Completo
+              </a>
+              <a href="img/1.png" target="_blank" class="btn-secondary-custom">
+                <i class="fas fa-image"></i> Ver Infografía CV
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. CONTACT SECTION (CONTACTO)
+       ======================================================================== -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      
+      <div class="section-title-wrap reveal-fade">
+        <span class="section-subtitle">¿Tienes una idea en mente?</span>
+        <h2 class="section-title">¡Iniciemos tu <span class="text-gradient">Proyecto Digital</span>!</h2>
+        <p class="section-desc">Ponte en contacto directo conmigo a través de WhatsApp, correo electrónico o redes sociales para cotizaciones, asesorías o colaboraciones.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        
+        <!-- Left: Direct Contact Channels -->
+        <div class="col-lg-5 reveal-fade">
+          <div class="d-flex flex-column gap-3 h-100">
+            
+            <!-- WhatsApp Card -->
+            <a href="https://wa.me/584242243906?text=Hola%20H%C3%A9ctor,%20me%20gustar%C3%ADa%20cotizar%20un%20sitio%20web" target="_blank" class="glass-card contact-method-card text-decoration-none">
+              <div class="contact-icon text-success">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="contact-info">
+                <h4 class="fw-bold">WhatsApp Directo</h4>
+                <p class="text-muted small mb-0">+58 0424-2243906 (Respuesta Rápida)</p>
+              </div>
+            </a>
+
+            <!-- Email Card -->
+            <div class="glass-card contact-method-card">
+              <div class="contact-icon text-warning">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-info flex-grow-1">
+                <h4 class="fw-bold">Correo Electrónico</h4>
+                <p class="text-muted small mb-1">webtordev@gmail.com</p>
+                <button class="btn-copy btn-copy-action" data-copy="webtordev@gmail.com" title="Copiar correo">
+                  <i class="fas fa-copy me-1"></i> Copiar Email
+                </button>
+              </div>
+            </div>
+
+            <!-- Social Media Hub -->
+            <div class="glass-card p-4">
+              <h4 class="h5 fw-bold mb-3"><i class="fas fa-share-nodes text-primary me-2"></i>Redes Sociales:</h4>
+              <div class="d-flex gap-2">
+                <a href="https://github.com/HectorInojosa23" target="_blank" class="social-btn-round" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/webtordevr/" target="_blank" class="social-btn-round text-danger" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/channel/UCbcr0Vc1-gCAiq7A1TIGj9A" target="_blank" class="social-btn-round text-danger" title="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="mailto:webtordev@gmail.com" class="social-btn-round text-warning" title="Email"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Instant Message Dispatcher (WhatsApp Form) -->
+        <div class="col-lg-7 reveal-fade reveal-delay-1">
+          <div class="glass-card p-4 p-md-5">
+            <h3 class="h4 fw-bold mb-2">Envíame un Mensaje Rápido</h3>
+            <p class="text-muted small mb-4">Completa el formulario y se generará un mensaje directo para iniciar nuestra conversación.</p>
+
+            <form id="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contact-name" class="form-label small fw-bold text-muted">Tu Nombre:</label>
+                  <input type="text" id="contact-name" class="form-control form-control-custom w-100" placeholder="Ej: Carlos Mendoza" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="contact-email" class="form-label small fw-bold text-muted">Tu Correo o Teléfono:</label>
+                  <input type="text" id="contact-email" class="form-control form-control-custom w-100" placeholder="Ej: carlos@empresa.com" required>
+                </div>
+                <div class="col-12">
+                  <label for="contact-subject" class="form-label small fw-bold text-muted">Tipo de Proyecto / Asunto:</label>
+                  <select id="contact-subject" class="form-control form-control-custom w-100">
+                    <option value="Tienda Online con WooCommerce">Tienda Online / E-Commerce con WooCommerce</option>
+                    <option value="Sitio Web Corporativo para Negocio">Sitio Web Corporativo para Negocio</option>
+                    <option value="Desarrollo Frontend con JavaScript/React">Desarrollo Frontend con JavaScript / React</option>
+                    <option value="Mantenimiento o Rediseño de Sitio Existente">Mantenimiento o Rediseño de Sitio Existente</option>
+                    <option value="Otro tipo de Consulta">Otro tipo de Consulta</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contact-message" class="form-label small fw-bold text-muted">Cuéntame sobre tu proyecto:</label>
+                  <textarea id="contact-message" rows="4" class="form-control form-control-custom w-100" placeholder="Describe brevemente tus requerimientos, objetivos y tiempos estimados..." required></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn-primary-custom w-100 justify-content-center py-3">
+                    <i class="fab fa-whatsapp fa-lg"></i> Enviar Mensaje por WhatsApp
+                  </button>
+                </div>
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. FOOTER
+       ======================================================================== -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        
+        <div class="col-md-6 text-center text-md-start">
+          <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-2">
+            <img src="img/faviconW2.png" width="28" height="24" alt="Logo">
+            <span class="fw-bold text-white fs-5 font-monospace">Héctor Inojosa</span>
+          </div>
+          <p class="small text-muted mb-0">Desarrollador Web Full Stack & Diseñador Digital. Creando soluciones web modernas con HTML5, CSS3, JavaScript, PHP, WordPress y <b>Vibe Coding con IA</b>.</p>
+        </div>
+
+        <div class="col-md-6 text-center text-md-end">
+          <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-2">
+            <a href="#inicio" class="text-muted small">Inicio</a>
+            <a href="#sobre-mi" class="text-muted small">Sobre Mí</a>
+            <a href="#proyectos" class="text-muted small">Proyectos</a>
+            <a href="portafolios.html" class="text-muted small">Labs JS</a>
+            <a href="Resumen.html" class="text-muted small">Curriculum</a>
+          </div>
+          <div class="small text-muted">
+            Desarrollado en sinergia: <b>Héctor Luis Inojosa Gómez</b> + <b>Inteligencia Artificial & Vibe Coding</b>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">
+          © 2026 Héctor Inojosa. Todos los derechos reservados. Proyecto con desarrollo conjunto humano + IA. Desplegado en GitHub Pages.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       11. TOAST NOTIFICATION & LIGHTBOX MODAL
+       ======================================================================== -->
+  <!-- Toast -->
+  <div class="toast-custom" id="toast-notification">
+    <i class="fas fa-circle-check text-success fa-lg"></i>
+    <span id="toast-message">Texto copiado al portapapeles</span>
+  </div>
+
+  <!-- Lightbox Modal for Project Details & Images -->
+  <div class="custom-modal-backdrop" id="project-modal">
+    <div class="custom-modal-box">
+      <button class="modal-close-btn" id="modal-close-btn" title="Cerrar modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <div class="rounded-3 overflow-hidden border border-secondary border-opacity-25 shadow">
+            <img src="img/word3.com.png" id="modal-img-target" alt="Vista Previa de Proyecto" class="w-100">
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <span class="badge-custom mb-2">Proyecto Destacado</span>
+          <h3 class="h4 fw-bold mb-3" id="modal-title-target">Título de Proyecto</h3>
+          <p class="text-muted small" id="modal-desc-target">Descripción detallada del proyecto y sus características clave.</p>
+          
+          <div class="pt-3 border-top border-secondary border-opacity-10 mt-4">
+            <a href="https://wa.me/584242243906?text=Hola%20H%C3%A9ctor,%20me%20interesa%20un%20proyecto%20similar%20a%20los%20de%20tu%20portafolio" target="_blank" class="btn-primary-custom w-100 justify-content-center">
+              <i class="fab fa-whatsapp"></i> Cotizar Proyecto Similar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" title="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom JS Logic -->
+  <script src="index.js"></script>
+
 </body>
 </html>

@@ -1,40 +1,76 @@
-body {
-
-margin: 0;
-padding: 0;
-
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-
-#primero {
-
-    margin: 0;
-padding: 0;
-    width: auto;
-    height: 100px;
-    background-color: black;
-
+body {
+  background: #080b11;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #ffffff;
 }
 
 #canvas1 {
-
-background-color: blue;
-width: 100%;
-
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
 }
 
-#div {
-
-    width: auto;
-
+.hud-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 450px;
+  pointer-events: none;
 }
 
-#tercero {
+.btn-back {
+  pointer-events: auto;
+  align-self: flex-start;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(249, 115, 22, 0.4);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.2s ease;
+}
 
-    margin: 0;
-padding: 0;
-    width: auto;
-    height: 100px;
-    background-color: black;
+.btn-back:hover {
+  background: #f97316;
+  border-color: #f97316;
+}
 
+.info-card {
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 18px 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.info-card h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+  color: #06b6d4;
+}
+
+.info-card p {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  line-height: 1.5;
 }

@@ -1,20 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="juegouno.css">
-    <title>Juego Scroller con JavaScript</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minijuego Scroller 2D | Héctor Inojosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="juegouno.css">
 </head>
 <body>
+
+  <!-- Game Container -->
+  <div class="game-container">
     <canvas id="canvas1"></canvas>
-    <img id="playerImage" src="img/2 Dog 2/Walk.png" alt="">
-    <img id="backgroundImage" src="img/game_background_3. 2.png" alt="">
-    <img id="enemyImage" src="img/6 Rat 2/Walk.png" alt="">
+    
+    <!-- UI Overlay -->
+    <div class="game-ui">
+      <a href="../../portafolios.html" class="btn-back">← Volver al Portafolio</a>
+      <div class="controls-hint">
+        <span>🎮 Controles: <b>[ESPACIO]</b> o <b>[FLECHA ARRIBA]</b> para saltar. En móvil: Toca la pantalla.</span>
+      </div>
+    </div>
+  </div>
 
+  <!-- Hidden Sprites -->
+  <img id="playerImage" src="img/2 Dog 2/Walk.png" alt="Player">
+  <img id="backgroundImage" src="img/game_background_3. 2.png" alt="Background">
+  <img id="enemyImage" src="img/6 Rat 2/Walk.png" alt="Enemy">
 
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
