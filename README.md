@@ -95,7 +95,7 @@ Este proyecto está construido con tecnologías web estándar (HTML5, CSS3 y Jav
 ## 📬 Contacto & Redes
 
 - **WhatsApp:** [+58 0424-2243906](https://wa.me/584242243906)
-- **Correo Electrónico:** [webtordev@gmail.com](mailto:webtordev@gmail.com)
+- **Correo Electrónico:** [inojosahector89@gmail.com](mailto:inojosahector89@gmail.com)
 - **GitHub:** [@HectorInojosa23](https://github.com/HectorInojosa23)
 - **Instagram:** [@webtordevr](https://www.instagram.com/webtordevr/)
 - **YouTube:** [Canal de YouTube](https://www.youtube.com/channel/UCbcr0Vc1-gCAiq7A1TIGj9A)

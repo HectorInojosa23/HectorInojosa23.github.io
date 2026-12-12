@@ -362,7 +362,7 @@ El código de este portafolio representa la perfecta sinergia: la visión, estru
   5. <span style="color:#f59e0b">Constelación de Partículas</span> - Demo interactivo de partículas`,
 
     contact: `Canales de Contacto:
-  • <b>Email:</b> <a href="mailto:webtordev@gmail.com" style="color:#38bdf8">webtordev@gmail.com</a>
+  • <b>Email:</b> <a href="mailto:inojosahector89@gmail.com" style="color:#38bdf8">inojosahector89@gmail.com</a>
   • <b>WhatsApp:</b> <a href="https://wa.me/584242243906" target="_blank" style="color:#10b981">+58 0424-2243906</a>
   • <b>GitHub:</b> <a href="https://github.com/HectorInojosa23" target="_blank" style="color:#f97316">github.com/HectorInojosa23</a>
   • <b>Instagram:</b> <a href="https://www.instagram.com/webtordevr/" target="_blank" style="color:#ec4899">@webtordevr</a>`,
